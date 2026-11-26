@@ -1,0 +1,145 @@
+Config,PC,Test,Should be,Result,Correct?
+Baseline,Staff1,Ping Server-Web,Allowed,Allowed,Yes
+Baseline,Staff1,Ping Server-Finance,Allowed,Allowed,Yes
+Baseline,Staff1,Web Server-Web,Allowed,Allowed,Yes
+Baseline,Staff1,Web Server-Finance,Allowed,Allowed,Yes
+Baseline,Staff2,Ping Server-Web,Allowed,Allowed,Yes
+Baseline,Staff2,Ping Server-Finance,Allowed,Allowed,Yes
+Baseline,Staff2,Web Server-Web,Allowed,Allowed,Yes
+Baseline,Staff2,Web Server-Finance,Allowed,Allowed,Yes
+Baseline,Guest1,Ping Server-Web,Blocked,Blocked,Yes
+Baseline,Guest1,Ping Server-Finance,Blocked,Blocked,Yes
+Baseline,Guest1,Web Server-Web,Allowed,Allowed,Yes
+Baseline,Guest1,Web Server-Finance,Blocked,Blocked,Yes
+Baseline,Guest2,Ping Server-Web,Blocked,Blocked,Yes
+Baseline,Guest2,Ping Server-Finance,Blocked,Blocked,Yes
+Baseline,Guest2,Web Server-Web,Allowed,Allowed,Yes
+Baseline,Guest2,Web Server-Finance,Blocked,Blocked,Yes
+F1,Staff1,Ping Server-Web,Allowed,Allowed,Yes
+F1,Staff1,Ping Server-Finance,Allowed,Allowed,Yes
+F1,Staff1,Web Server-Web,Allowed,Allowed,Yes
+F1,Staff1,Web Server-Finance,Allowed,Allowed,Yes
+F1,Staff2,Ping Server-Web,Allowed,Allowed,Yes
+F1,Staff2,Ping Server-Finance,Allowed,Allowed,Yes
+F1,Staff2,Web Server-Web,Allowed,Allowed,Yes
+F1,Staff2,Web Server-Finance,Allowed,Allowed,Yes
+F1,Guest1,Ping Server-Web,Blocked,Allowed,No - false permit
+F1,Guest1,Ping Server-Finance,Blocked,Allowed,No - false permit
+F1,Guest1,Web Server-Web,Allowed,Allowed,Yes
+F1,Guest1,Web Server-Finance,Blocked,Allowed,No - false permit
+F1,Guest2,Ping Server-Web,Blocked,Allowed,No - false permit
+F1,Guest2,Ping Server-Finance,Blocked,Allowed,No - false permit
+F1,Guest2,Web Server-Web,Allowed,Allowed,Yes
+F1,Guest2,Web Server-Finance,Blocked,Allowed,No - false permit
+F2,Staff1,Ping Server-Web,Allowed,Allowed,Yes
+F2,Staff1,Ping Server-Finance,Allowed,Allowed,Yes
+F2,Staff1,Web Server-Web,Allowed,Allowed,Yes
+F2,Staff1,Web Server-Finance,Allowed,Allowed,Yes
+F2,Staff2,Ping Server-Web,Allowed,Allowed,Yes
+F2,Staff2,Ping Server-Finance,Allowed,Allowed,Yes
+F2,Staff2,Web Server-Web,Allowed,Allowed,Yes
+F2,Staff2,Web Server-Finance,Allowed,Allowed,Yes
+F2,Guest1,Ping Server-Web,Blocked,Blocked,Yes
+F2,Guest1,Ping Server-Finance,Blocked,Blocked,Yes
+F2,Guest1,Web Server-Web,Allowed,Blocked,No - false block
+F2,Guest1,Web Server-Finance,Blocked,Blocked,Yes
+F2,Guest2,Ping Server-Web,Blocked,Blocked,Yes
+F2,Guest2,Ping Server-Finance,Blocked,Blocked,Yes
+F2,Guest2,Web Server-Web,Allowed,Blocked,No - false block
+F2,Guest2,Web Server-Finance,Blocked,Blocked,Yes
+F3a,Staff1,Ping Server-Web,Allowed,Allowed,Yes
+F3a,Staff1,Ping Server-Finance,Allowed,Allowed,Yes
+F3a,Staff1,Web Server-Web,Allowed,Allowed,Yes
+F3a,Staff1,Web Server-Finance,Allowed,Allowed,Yes
+F3a,Staff2,Ping Server-Web,Allowed,Allowed,Yes
+F3a,Staff2,Ping Server-Finance,Allowed,Allowed,Yes
+F3a,Staff2,Web Server-Web,Allowed,Allowed,Yes
+F3a,Staff2,Web Server-Finance,Allowed,Allowed,Yes
+F3a,Guest1,Ping Server-Web,Blocked,Blocked,Yes
+F3a,Guest1,Ping Server-Finance,Blocked,Blocked,Yes
+F3a,Guest1,Web Server-Web,Allowed,Allowed,Yes
+F3a,Guest1,Web Server-Finance,Blocked,Blocked,Yes
+F3a,Guest2,Ping Server-Web,Blocked,Blocked,Yes
+F3a,Guest2,Ping Server-Finance,Blocked,Blocked,Yes
+F3a,Guest2,Web Server-Web,Allowed,Allowed,Yes
+F3a,Guest2,Web Server-Finance,Blocked,Blocked,Yes
+F3b,Staff1,Ping Server-Web,Allowed,Allowed,Yes
+F3b,Staff1,Ping Server-Finance,Allowed,Allowed,Yes
+F3b,Staff1,Web Server-Web,Allowed,Allowed,Yes
+F3b,Staff1,Web Server-Finance,Allowed,Allowed,Yes
+F3b,Staff2,Ping Server-Web,Allowed,Allowed,Yes
+F3b,Staff2,Ping Server-Finance,Allowed,Allowed,Yes
+F3b,Staff2,Web Server-Web,Allowed,Allowed,Yes
+F3b,Staff2,Web Server-Finance,Allowed,Allowed,Yes
+F3b,Guest1,Ping Server-Web,Blocked,Blocked,Yes
+F3b,Guest1,Ping Server-Finance,Blocked,Blocked,Yes
+F3b,Guest1,Web Server-Web,Allowed,Allowed,Yes
+F3b,Guest1,Web Server-Finance,Blocked,Allowed,No - false permit
+F3b,Guest2,Ping Server-Web,Blocked,Blocked,Yes
+F3b,Guest2,Ping Server-Finance,Blocked,Blocked,Yes
+F3b,Guest2,Web Server-Web,Allowed,Allowed,Yes
+F3b,Guest2,Web Server-Finance,Blocked,Allowed,No - false permit
+F4,Staff1,Ping Server-Web,Allowed,Allowed,Yes
+F4,Staff1,Ping Server-Finance,Allowed,Allowed,Yes
+F4,Staff1,Web Server-Web,Allowed,Allowed,Yes
+F4,Staff1,Web Server-Finance,Allowed,Allowed,Yes
+F4,Staff2,Ping Server-Web,Allowed,Allowed,Yes
+F4,Staff2,Ping Server-Finance,Allowed,Allowed,Yes
+F4,Staff2,Web Server-Web,Allowed,Allowed,Yes
+F4,Staff2,Web Server-Finance,Allowed,Allowed,Yes
+F4,Guest1,Ping Server-Web,Blocked,Blocked,Yes
+F4,Guest1,Ping Server-Finance,Blocked,Blocked,Yes
+F4,Guest1,Web Server-Web,Allowed,Allowed,Yes
+F4,Guest1,Web Server-Finance,Blocked,Blocked,Yes
+F4,Guest2,Ping Server-Web,Blocked,Blocked,Yes
+F4,Guest2,Ping Server-Finance,Blocked,Blocked,Yes
+F4,Guest2,Web Server-Web,Allowed,Allowed,Yes
+F4,Guest2,Web Server-Finance,Blocked,Blocked,Yes
+F5,Staff1,Ping Server-Web,Allowed,Allowed,Yes
+F5,Staff1,Ping Server-Finance,Allowed,Allowed,Yes
+F5,Staff1,Web Server-Web,Allowed,Allowed,Yes
+F5,Staff1,Web Server-Finance,Allowed,Allowed,Yes
+F5,Staff2,Ping Server-Web,Allowed,Allowed,Yes
+F5,Staff2,Ping Server-Finance,Allowed,Allowed,Yes
+F5,Staff2,Web Server-Web,Allowed,Allowed,Yes
+F5,Staff2,Web Server-Finance,Allowed,Allowed,Yes
+F5,Guest1,Ping Server-Web,Blocked,Blocked,Yes
+F5,Guest1,Ping Server-Finance,Blocked,Blocked,Yes
+F5,Guest1,Web Server-Web,Allowed,Blocked,No - false block
+F5,Guest1,Web Server-Finance,Blocked,Blocked,Yes
+F5,Guest2,Ping Server-Web,Blocked,Blocked,Yes
+F5,Guest2,Ping Server-Finance,Blocked,Blocked,Yes
+F5,Guest2,Web Server-Web,Allowed,Blocked,No - false block
+F5,Guest2,Web Server-Finance,Blocked,Blocked,Yes
+F6,Staff1,Ping Server-Web,Allowed,Blocked,No - false block
+F6,Staff1,Ping Server-Finance,Allowed,Blocked,No - false block
+F6,Staff1,Web Server-Web,Allowed,Blocked,No - false block
+F6,Staff1,Web Server-Finance,Allowed,Blocked,No - false block
+F6,Staff2,Ping Server-Web,Allowed,Blocked,No - false block
+F6,Staff2,Ping Server-Finance,Allowed,Blocked,No - false block
+F6,Staff2,Web Server-Web,Allowed,Blocked,No - false block
+F6,Staff2,Web Server-Finance,Allowed,Blocked,No - false block
+F6,Guest1,Ping Server-Web,Blocked,Blocked,Yes
+F6,Guest1,Ping Server-Finance,Blocked,Blocked,Yes
+F6,Guest1,Web Server-Web,Allowed,Blocked,No - false block
+F6,Guest1,Web Server-Finance,Blocked,Blocked,Yes
+F6,Guest2,Ping Server-Web,Blocked,Blocked,Yes
+F6,Guest2,Ping Server-Finance,Blocked,Blocked,Yes
+F6,Guest2,Web Server-Web,Allowed,Blocked,No - false block
+F6,Guest2,Web Server-Finance,Blocked,Blocked,Yes
+F7,Staff1,Ping Server-Web,Allowed,Blocked,No - false block
+F7,Staff1,Ping Server-Finance,Allowed,Blocked,No - false block
+F7,Staff1,Web Server-Web,Allowed,Blocked,No - false block
+F7,Staff1,Web Server-Finance,Allowed,Blocked,No - false block
+F7,Staff2,Ping Server-Web,Allowed,Blocked,No - false block
+F7,Staff2,Ping Server-Finance,Allowed,Blocked,No - false block
+F7,Staff2,Web Server-Web,Allowed,Blocked,No - false block
+F7,Staff2,Web Server-Finance,Allowed,Blocked,No - false block
+F7,Guest1,Ping Server-Web,Blocked,Blocked,Yes
+F7,Guest1,Ping Server-Finance,Blocked,Blocked,Yes
+F7,Guest1,Web Server-Web,Allowed,Blocked,No - false block
+F7,Guest1,Web Server-Finance,Blocked,Blocked,Yes
+F7,Guest2,Ping Server-Web,Blocked,Blocked,Yes
+F7,Guest2,Ping Server-Finance,Blocked,Blocked,Yes
+F7,Guest2,Web Server-Web,Allowed,Blocked,No - false block
+F7,Guest2,Web Server-Finance,Blocked,Blocked,Yes
